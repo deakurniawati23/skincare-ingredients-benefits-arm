@@ -1,0 +1,11 @@
+{
+  "Hyaluronic Acid": "hyaluron(?!idase)",
+  "Niacinamide": "\\bniacinamide\\b|\\bnicotinamide\\b(?!\\s+adenine)",
+  "Retinoid": "\\bretinol\\b|\\bretinal\\b|\\bretinaldehyde\\b|\\bretinyl\\b|\\bretinoate\\b|\\btretinoin\\b|\\bisotretinoin\\b|\\badapalene\\b|\\btazarotene\\b|\\btrifarotene\\b|\\bacitretin\\b",
+  "Vitamin C": "ascorbic acid|ascorbyl|ascorbate",
+  "Ceramide": "ceramide",
+  "Glycolic Acid": "\\bglycolic acid\\b(?!\\s*copolymer)|hydroxyacetic acid",
+  "Lactic Acid": "\\blactic acid\\b(?!\\s*(bacteria|/))|2-hydroxypropanoic acid",
+  "Salicylic Acid": "\\bsalicylic acid\\b|betaine salicylate",
+  "Kojic Acid": "kojic"
+}
